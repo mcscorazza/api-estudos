@@ -1,11 +1,8 @@
-import express from "express"
-import { rotas } from "./routes/index.js";
+import express from 'express'
+import { routes } from './routes/index.js';
 
-const app = express()
-app.use('/api', rotas)
+const app = express();
 
-const PORT = Number(process.env.PORT) || 3000;
+app.use('/api', routes)
 
-app.listen(PORT, "0.0.0.0", () => {
-    console.log(`API Rodando na porta: ${PORT}`)
-})
+app.listen(3000, '0.0.0.0', () => { console.log("API rodando na porta 3000!")})
