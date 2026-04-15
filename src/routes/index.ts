@@ -1,8 +1,9 @@
 import { Router } from "express";
-import { usersRoute } from "./users.route.js";
 
 const routes = Router();
 
-routes.get('/users', usersRoute);
+routes.get('/users', (req, res) => {
+    res.json({ "response": "SUCCESS" });
+});
 
 export { routes }
